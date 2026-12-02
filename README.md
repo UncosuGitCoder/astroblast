@@ -8,8 +8,10 @@ un único ejecutable.
 
 ## Descargar
 
-El ejecutable está en la sección **Releases** de este repositorio. Descarga
-`AstroBlast.exe` y haz doble clic; no hace falta instalar Python.
+El ejecutable está en la sección
+**[Releases](https://github.com/UncosuGitCoder/astroblast/releases/latest)**
+de este repositorio. Descarga `AstroBlast.exe` y haz doble clic; no hace falta
+instalar Python.
 
 ## Cómo jugar
 
